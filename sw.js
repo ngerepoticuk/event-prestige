@@ -1,6 +1,6 @@
 /* sw.js — service worker sederhana: cache-first utk aset lokal.
    Aktif hanya bila app di-host (http/https, mis. Netlify). Di file:// otomatis tidak jalan. */
-var CACHE = "app-v5";
+var CACHE = "app-v7-ai";
 var CORE = ["./", "./index.html", "./config.js", "./styles/app.css", "./manifest.json"];
 
 self.addEventListener("install", function (e) {

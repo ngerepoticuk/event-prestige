@@ -5,7 +5,7 @@ window.APP = {
   tagline: "Proposal & promosi vendor, dibantu AI",
   logo: "",
   modul: ["klien", "budget", "tamu", "vendor", "timeline", "proposal", "promosi"],
-  ai: { provider: "gemini", model: "gemini-2.0-flash" },
+  ai: { provider: "gemini", model: "gemini-3.6-flash" },
   tema: {
     theme: "dark", glass: false, accent: "#fb7185",
     vars: {
